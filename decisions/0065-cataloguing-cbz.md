@@ -1,6 +1,6 @@
 # ADR-0065: How a CBZ file gets into the catalogue
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-26
 
 ## Context
@@ -12,6 +12,8 @@ The scanner has to turn a file into a series, a work and an edition (ADR-0007). 
 **The folder decides what belongs together. Metadata only describes it.**
 
 Every new file becomes a new work with one edition and one CBZ rendition.
+
+File names are messy, so the exact patterns live in the code and its tests, and the examples here only illustrate the rules. A new pattern that follows these rules doesn't need a new ADR.
 
 **Series**
 
