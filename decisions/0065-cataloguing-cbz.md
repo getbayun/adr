@@ -55,12 +55,20 @@ Example: the folder `Backstabbed in a Backwater Dungeon (Digital) (1r0n, Ushi)` 
 | `Saga c012 v03.cbz` | 12 |
 | `Saga 003 r1.cbz`, `Saga 003 f2.cbz` | 3 |
 | `Saga 03 (of 06).cbz`, `Saga 03 of 06.cbz` | 3 |
+| `Saga c001.2.cbz` | 1.2 |
 | `Saga c2c.cbz` | none |
 | `Saga v03.cbz` alone | none |
 | `Saga v01.cbz` and `Saga v02.cbz`, nothing else | 1 and 2 |
 | `Saga 2016 Annual.cbz` | none |
 | `Saga 1 2.cbz` | none |
 | `100 Bullets 05.cbz` in the folder "100 Bullets" | 5 |
+
+**Parts of a chapter and specials**
+
+- A chapter can be split into parts, such as `c001.1` and `c001.2`. Each part is a work with its own number, sorted by that number.
+- A lone `.5`, such as `c010.5` without any other decimal part of chapter 10, is a special: bonus pictures, a note about a break and so on. Next to `c010.1` it is an ordinary part.
+- Any other lone decimal, such as `c010.1`, is an ordinary chapter, because its next part may still arrive.
+- Whether a work is a special isn't saved. It is computed from the numbers in the series when it is needed, so a new file can change it. What it means for chapter counts and trackers is decided with them.
 
 **Revisions of a scan**
 
@@ -85,6 +93,7 @@ Example: the folder `Backstabbed in a Backwater Dungeon (Digital) (1r0n, Ushi)` 
 
 **Rescan**
 
+- The title of the series, the numbers and the revisions are computed again from the current files of a folder whenever one of them changes.
 - When the content or the path of a file changes, its title, number and edition data are read again. Fields in `locked_fields` stay (ADR-0026).
 - A damaged file, or one whose `ComicInfo.xml` can't be read, keeps the data it already had.
 - `work`, `series` and the place of a work in a series can't be locked yet. They have to get a lock in the same change that lets people edit them.
