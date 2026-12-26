@@ -13,16 +13,17 @@ Folder names can state a range of years, such as `(2018-2026)`. ADR-0065 keeps a
 
 ## Decision
 
-This adds to ADR-0065. Everything else there stays.
+This adds to ADR-0065. Everything else there stays, except for the one change marked below.
 
 **Volume or chapter**
 
 - A number in a series has a unit: volume, chapter or unknown.
 - `c`, `ch` and `chapter` before the number mean a chapter. `v`, `vol` and `volume`, and the number taken from `Volume` in `ComicInfo.xml`, mean a volume. Any other number, also one from `Number`, has an unknown unit, unless the file name has the same number with a marker.
+- **Change to ADR-0065:** a number marked as a chapter in the file name wins over `Volume` from `ComicInfo.xml`. In `c212.cbz` with `Volume` 12, the volume only says where the chapter belongs, so it is chapter 212. `Number` still wins over both.
 - When at least one file in a folder is marked as a chapter, a file with only `vX` is volume X.
 - In a folder without marked chapters, the cautious rule from ADR-0065 stays, because in comics `vX` can mean anything.
 - In a series, volumes come first, then chapters together with numbers of an unknown unit, then works without a number.
-- The warning about the same number concerns only numbers with the same unit.
+- The warning about the same number treats an unknown unit as a chapter: `003` and `c003` cause it, and `v03` and `c003` don't.
 - The server doesn't guess which chapters a volume contains. When it is known, it goes to the coverage of the edition, which already has the same units (ADR-0026).
 
 **Years**
