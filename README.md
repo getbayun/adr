@@ -1,0 +1,81 @@
+# Architecture decision records
+
+Every design decision behind [Bayun](https://github.com/getbayun/bayun), a self-hosted library server for comics, ebooks and audiobooks.
+
+## Rules
+
+1. One decision is one file: `decisions/NNNN-short-title.md`. Numbers are never reused.
+2. A new ADR starts from [TEMPLATE.md](TEMPLATE.md) with the status **Proposed**. The project owner accepts it.
+3. The content of an accepted decision doesn't change. A change is a new ADR, and the old one gets the status **Superseded by ADR-NNNN**.
+4. A PR in a code repository gives the number of the ADR it follows.
+5. Rejected ideas stay too, with the status **Rejected**.
+
+Statuses: Open, Proposed, Accepted, Rejected, Superseded.
+
+## Index
+
+| No. | Decision | Status |
+|---|---|---|
+| [0001](decisions/0001-adrs-in-a-separate-repo.md) | ADRs in a separate repository | Accepted |
+| [0002](decisions/0002-clean-room.md) | Clean room | Accepted |
+| [0003](decisions/0003-rust-axum-server.md) | Server in Rust with Axum | Accepted |
+| [0004](decisions/0004-flutter-mobile-app.md) | Mobile app in Flutter | Accepted |
+| [0005](decisions/0005-flutter-web.md) | Web app in Flutter Web | Proposed |
+| [0006](decisions/0006-sqlite-sqlx.md) | SQLite with SQLx | Accepted |
+| [0007](decisions/0007-data-model.md) | Data model | Accepted |
+| [0008](decisions/0008-file-identity.md) | File identity | Accepted |
+| [0009](decisions/0009-progress-position.md) | Progress position | Accepted |
+| [0010](decisions/0010-shared-progress.md) | Shared progress for ebooks and audiobooks | Proposed |
+| [0011](decisions/0011-rest-openapi.md) | REST and OpenAPI | Accepted |
+| [0012](decisions/0012-device-tokens.md) | Device tokens | Accepted |
+| [0013](decisions/0013-cbz-only-mvp.md) | CBZ-only MVP | Accepted |
+| [0014](decisions/0014-mihon-first-client.md) | Mihon as the first client | Proposed |
+| [0015](decisions/0015-modular-monolith.md) | Modular monolith | Accepted |
+| [0016](decisions/0016-dependency-licenses.md) | Dependency licenses | Accepted |
+| [0017](decisions/0017-pages-and-thumbnails.md) | Pages and thumbnails | Accepted |
+| [0018](decisions/0018-project-license.md) | Project license | Accepted |
+| [0019](decisions/0019-no-rust-in-the-app.md) | No Rust in the app at first | Proposed |
+| [0020](decisions/0020-epub-and-pdf-in-scope.md) | EPUB and PDF in scope | Accepted |
+| [0021](decisions/0021-kind-and-format.md) | Content kind separate from format | Accepted |
+| [0022](decisions/0022-pdf-support.md) | PDF support | Proposed |
+| [0023](decisions/0023-epub-on-the-server.md) | EPUB support on the server | Proposed |
+| [0024](decisions/0024-epub-engine.md) | EPUB engine in the app | Open |
+| [0025](decisions/0025-editions-and-trackers-in-scope.md) | Editions and trackers in scope | Accepted |
+| [0026](decisions/0026-edition-model.md) | Model of editions and publication lines | Accepted |
+| [0027](decisions/0027-tracker-architecture.md) | Tracker architecture | Proposed |
+| [0028](decisions/0028-mangabaka-first-tracker.md) | MangaBaka as the first tracker | Proposed |
+| [0029](decisions/0029-tracker-secrets.md) | Storing tracker tokens | Proposed |
+| [0030](decisions/0030-visual-language.md) | Visual language of the app | Proposed |
+| [0031](decisions/0031-navigation.md) | Navigation and layout on different screens | Proposed |
+| [0032](decisions/0032-accounts-and-profiles.md) | Accounts and profiles | Accepted |
+| [0033](decisions/0033-roles-and-access.md) | Roles and library access | Accepted |
+| [0034](decisions/0034-clean-room-scope.md) | The clean room covers every similar project | Accepted |
+| [0035](decisions/0035-material-3-expressive.md) | Theme based on Material 3 Expressive | Proposed |
+| [0036](decisions/0036-accept-ideas-list.md) | Accepting the list of ideas | Accepted |
+| [0037](decisions/0037-podcasts-and-magazines.md) | Podcasts and magazines in the model, support later | Accepted |
+| [0038](decisions/0038-podcast-and-magazine-model.md) | Podcast and magazine model | Accepted |
+| [0039](decisions/0039-collections-lists-relations.md) | Collections, reading lists and relations | Proposed |
+| [0040](decisions/0040-saved-filters.md) | Saved filters | Open |
+| [0041](decisions/0041-reading-history.md) | Reading history | Accepted |
+| [0042](decisions/0042-detecting-file-changes.md) | Detecting file changes | Proposed |
+| [0043](decisions/0043-backups.md) | Backups | Proposed |
+| [0044](decisions/0044-reader-settings.md) | Reader settings | Proposed |
+| [0045](decisions/0045-online-metadata.md) | Online metadata | Proposed |
+| [0046](decisions/0046-review-queue.md) | Review queue for new files | Proposed |
+| [0047](decisions/0047-annotations.md) | Bookmarks, highlights and notes | Proposed |
+| [0048](decisions/0048-text-audio-sync.md) | Text synchronized with a recording | Proposed |
+| [0049](decisions/0049-mobi-azw3-fb2.md) | MOBI, AZW3 and FB2 | Open |
+| [0050](decisions/0050-age-limits.md) | Age limits | Proposed |
+| [0051](decisions/0051-oidc-sign-in.md) | OIDC sign-in | Proposed |
+| [0052](decisions/0052-import-from-other-servers.md) | Import from other servers | Proposed |
+| [0053](decisions/0053-full-text-search.md) | Full-text search in books | Proposed |
+| [0054](decisions/0054-english-base-language.md) | English as the base language, many interface languages | Accepted |
+| [0055](decisions/0055-name-bayun.md) | The product is called Bayun | Accepted |
+| [0056](decisions/0056-logo.md) | Logo and icon | Accepted |
+| [0057](decisions/0057-non-commercial-project.md) | A non-commercial, self-hosted-only project | Accepted |
+| [0058](decisions/0058-domain-and-identifiers.md) | Domain, organization and identifiers | Accepted |
+| [0059](decisions/0059-universe.md) | A universe connects series of different kinds | Accepted |
+| [0060](decisions/0060-repository-layout.md) | Repository layout | Accepted |
+| [0061](decisions/0061-public-content-in-english.md) | Everything public is in English | Accepted |
+| [0062](decisions/0062-code-quality.md) | Clear, readable and testable code | Accepted |
+| [0063](decisions/0063-accessibility.md) | Accessibility is a requirement | Proposed |
