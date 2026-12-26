@@ -48,10 +48,18 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 | `Saga 1 2.cbz` | none |
 | `100 Bullets 05.cbz` in the folder "100 Bullets" | 5 |
 
-**Two files with the same number**
+**Revisions of a scan**
 
-- They stay two works in the series, each with its own progress, sorted by file name. They can be two revisions of a scan, but also two different comics, and the name doesn't say which one is better.
-- When a new revision takes the place of a file that is gone, ADR-0008 applies: it is a new file, the old progress stays, and the administrator can confirm that it is the same comic. Then the progress moves.
+- Two files in one folder are revisions of one comic when their names are the same apart from a revision marker after the number: `r2`, `f2` or `v2`, also in brackets. No marker means the first one. So `Saga 003.cbz` and `Saga 003 r2.cbz` are one comic, and `Saga v1 003.cbz` and `Saga v2 003.cbz` are two.
+- The newest revision always wins, and the scan reports a warning. The catalogue has one work with one rendition, and the older file is saved as replaced by the newer one. Progress stays with the rendition (ADR-0008).
+- It works the same when the older file is already gone. When the newest file disappears, the next newest takes its place.
+- Files with the same number and other differences in their names stay separate works, each with its own progress, and the scan reports a warning. The same goes for different markers, such as `r2` and `f1`, because their order isn't known.
+
+**Works without a number**
+
+- There is no separate type for a one-shot. Whether something is a series is computed from what the folder holds, in the same way for every kind of content.
+- A folder with one work without a number is shown as a single title. When more files arrive, it is shown as a series, and progress stays.
+- A folder with many works without numbers is a series sorted by file name.
 
 **Work and edition**
 
@@ -81,5 +89,7 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 - Several series in one folder become one series until the files are sorted into folders or moved by hand.
 - Manga named `v01`, `v02` without `ComicInfo.xml` is in the right order but has no numbers. We should come back to this before trackers (stage 5), because they need the number of a volume.
 - An ebook and an audiobook of one series meet only after the administrator joins their series.
-- A new table connects folders with series.
+- A new table connects folders with series, and `file` gets a column for the file that replaces it.
+- A revision marker makes a replaced file certain, so step 5 of ADR-0008 (a suggestion for the administrator) isn't needed for it.
+- Two different comics whose names differ only by a marker after the number would be joined. The warning lets the administrator notice it.
 - `AlternateSeries` and story arcs aren't read yet.
