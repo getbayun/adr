@@ -80,3 +80,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0062](decisions/0062-code-quality.md) | Clear, readable and testable code | Accepted |
 | [0063](decisions/0063-accessibility.md) | Accessibility is a requirement | Proposed |
 | [0064](decisions/0064-strict-tables-and-time.md) | Strict tables and time in milliseconds | Accepted |
+| [0065](decisions/0065-cataloguing-cbz.md) | How a CBZ file gets into the catalogue | Proposed |
