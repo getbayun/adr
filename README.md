@@ -57,7 +57,7 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0039](decisions/0039-collections-lists-relations.md) | Collections, reading lists and relations | Proposed |
 | [0040](decisions/0040-saved-filters.md) | Saved filters | Open |
 | [0041](decisions/0041-reading-history.md) | Reading history | Accepted |
-| [0042](decisions/0042-detecting-file-changes.md) | Detecting file changes | Proposed |
+| [0042](decisions/0042-detecting-file-changes.md) | Detecting file changes | Accepted |
 | [0043](decisions/0043-backups.md) | Backups | Proposed |
 | [0044](decisions/0044-reader-settings.md) | Reader settings | Proposed |
 | [0045](decisions/0045-online-metadata.md) | Online metadata | Proposed |
@@ -80,4 +80,5 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0062](decisions/0062-code-quality.md) | Clear, readable and testable code | Accepted |
 | [0063](decisions/0063-accessibility.md) | Accessibility is a requirement | Proposed |
 | [0064](decisions/0064-strict-tables-and-time.md) | Strict tables and time in milliseconds | Accepted |
-| [0066](decisions/0066-notify-licenses.md) | CC0-1.0 and BSL-1.0 for folder watching | Proposed |
+| [0065](decisions/0065-cataloguing-cbz.md) | How a CBZ file gets into the catalogue | Accepted |
+| [0066](decisions/0066-notify-licenses.md) | CC0-1.0 and BSL-1.0 for folder watching | Accepted |

@@ -1,6 +1,6 @@
 # ADR-0066: CC0-1.0 and BSL-1.0 for folder watching
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-26
 
 ## Context
