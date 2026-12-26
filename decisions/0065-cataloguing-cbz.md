@@ -30,7 +30,7 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 3. The file name, only when it is unambiguous:
    - Text in brackets is left out first, so tags such as `(c2c)` ("cover to cover") or `(2016)` mean nothing. Then the folder's name is left out from the beginning.
    - A number counts only as a separate word. It can follow `#`, `c`, `ch`, `chapter`, `no` or `nr`, and a number marked this way wins over others.
-   - `v2`, `vol 2` and similar never count, because in comics they can mean a volume, a run of the series or a version of the scan. A year and the total in "3 of 6" don't count either.
+   - `v2`, `vol 2` and similar never count, because in comics they can mean a volume, a run of the series or a version of the scan. `r2` (revision) and `f2` (fix) never count either. A year and the total in "3 of 6" don't count.
    - When exactly one number is left, it is the number.
 4. Otherwise the work has no number. It is sorted by its file name in natural order, so 2 comes before 10.
 
@@ -40,12 +40,18 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 | `Saga #10.5.cbz` | 10.5 |
 | `Saga v2 003.cbz` | 3 |
 | `Saga c012 v03.cbz` | 12 |
+| `Saga 003 r1.cbz`, `Saga 003 f2.cbz` | 3 |
 | `Saga 03 (of 06).cbz`, `Saga 03 of 06.cbz` | 3 |
 | `Saga c2c.cbz` | none |
 | `Saga v03.cbz` | none, sorted by name |
 | `Saga 2016 Annual.cbz` | none |
 | `Saga 1 2.cbz` | none |
 | `100 Bullets 05.cbz` in the folder "100 Bullets" | 5 |
+
+**Two files with the same number**
+
+- They stay two works in the series, each with its own progress, sorted by file name. They can be two revisions of a scan, but also two different comics, and the name doesn't say which one is better.
+- When a new revision takes the place of a file that is gone, ADR-0008 applies: it is a new file, the old progress stays, and the administrator can confirm that it is the same comic. Then the progress moves.
 
 **Work and edition**
 
@@ -56,7 +62,7 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 
 **Rescan**
 
-- When the content of a file changes, its title, number and edition data are read again. Fields in `locked_fields` stay (ADR-0026).
+- When the content or the path of a file changes, its title, number and edition data are read again. Fields in `locked_fields` stay (ADR-0026).
 - A damaged file, or one whose `ComicInfo.xml` can't be read, keeps the data it already had.
 - `work`, `series` and the place of a work in a series can't be locked yet. They have to get a lock in the same change that lets people edit them.
 - The scanner doesn't delete a series that became empty. The catalogue hides it, just as it hides a work without files.
