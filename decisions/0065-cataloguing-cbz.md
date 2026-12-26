@@ -15,13 +15,26 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 
 **Series**
 
-- One folder is one series: the folder that directly contains the file. Its title is the folder's name.
-- `Series` in `ComicInfo.xml` never moves a file to another series and never splits a folder.
+- One folder is one series: the folder that directly contains the file.
+- `Series` in `ComicInfo.xml` can only give the title. It never moves a file to another series and never splits a folder.
 - The exception is the library's root folder, where loose files of many series lie together. There, files of the same library with the same `Series` form a series. A file without it has no series.
 - The scanner never joins two folders, also when their names are the same. The server may suggest it, and the administrator decides.
 - The database remembers which folder leads to which series. When the administrator joins two folders, both lead to one series, and a rescan keeps that.
 - When a folder is renamed or moved, its series goes with it: a folder that isn't known yet and receives files moved from a folder that no longer has any takes over its series.
 - A file moved to another folder joins the series of that folder. A work whose series was set by hand stays where it was put.
+
+**Title of the series**
+
+The title is only what people see. Changing it never changes which files belong to the series. The first source that gives a title wins:
+
+1. A correction made by hand.
+2. `Series` from `ComicInfo.xml`, when all files in the folder that state it agree.
+3. The names of the files, when the part before the number is the same in all of them and is the folder's name with something added. People shorten folder names because of the limit on the length of a path in Windows.
+4. The folder's name.
+
+Text in brackets is left out of names, because it usually describes the scan. A year stays, so "Batman (2016)" keeps its title.
+
+Example: the folder `Backstabbed in a Backwater Dungeon (Digital) (1r0n, Ushi)` holds files such as `Backstabbed in a Backwater Dungeon - My Party Tried to Kill Me, But Thanks to an Infinite Gacha I Got LVL 9999 Friends and Am Out For Revenge c098 (2024) (Digital) (Rillant).cbz`. The title is the long one from the files, and the number is 98.
 
 **Number in the series**
 
@@ -30,7 +43,7 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 3. The file name, only when it is unambiguous:
    - Text in brackets is left out first, so tags such as `(c2c)` ("cover to cover") or `(2016)` mean nothing. Then the folder's name is left out from the beginning.
    - A number counts only as a separate word. It can follow `#`, `c`, `ch`, `chapter`, `no` or `nr`, and a number marked this way wins over others.
-   - `v2`, `vol 2` and similar never count, because in comics they can mean a volume, a run of the series or a version of the scan. `r2` (revision) and `f2` (fix) never count either. A year and the total in "3 of 6" don't count.
+   - `v2`, `vol 2` and similar can mean a volume, a run of the series or a version of the scan. They count only when a folder has at least two files, each has a different one and none has another number. `r2` (revision) and `f2` (fix) never count. A year and the total in "3 of 6" don't count.
    - When exactly one number is left, it is the number.
 4. Otherwise the work has no number. It is sorted by its file name in natural order, so 2 comes before 10.
 
@@ -43,7 +56,8 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 | `Saga 003 r1.cbz`, `Saga 003 f2.cbz` | 3 |
 | `Saga 03 (of 06).cbz`, `Saga 03 of 06.cbz` | 3 |
 | `Saga c2c.cbz` | none |
-| `Saga v03.cbz` | none, sorted by name |
+| `Saga v03.cbz` alone | none |
+| `Saga v01.cbz` and `Saga v02.cbz`, nothing else | 1 and 2 |
 | `Saga 2016 Annual.cbz` | none |
 | `Saga 1 2.cbz` | none |
 | `100 Bullets 05.cbz` in the folder "100 Bullets" | 5 |
@@ -60,6 +74,7 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 - There is no separate type for a one-shot. Whether something is a series is computed from what the folder holds, in the same way for every kind of content.
 - A folder with one work without a number is shown as a single title. When more files arrive, it is shown as a series, and progress stays.
 - A folder with many works without numbers is a series sorted by file name.
+- A setting that marks a folder as a collection of separate titles can be added later. It would belong to the connection between the folder and its series, so the model doesn't change.
 
 **Work and edition**
 
@@ -79,7 +94,7 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 
 - The name of the series from `ComicInfo.xml` decides: works for carefully tagged files. One different spelling splits a series, and two series with the same name are joined.
 - Metadata splits a folder when its files disagree: helps with folders that hold several series, but one wrong tag would split a good series. Marking a folder as mixed by hand can be added later.
-- Taking `v2` from the file name as the volume: right for most manga, wrong for many comics. No number is easier to correct than a wrong one.
+- Always taking `v2` from the file name as the volume: right for most manga, wrong for many comics. No number is easier to correct than a wrong one.
 - The top folder of the library as the series: handles subfolders, but fails when the top level is a publisher or an author.
 
 ## Consequences
@@ -87,7 +102,8 @@ Every new file becomes a new work with one edition and one CBZ rendition.
 - A library with one folder for each series works without any metadata, and bad metadata can't break it.
 - Subfolders such as "Specials" become separate series until the administrator joins them.
 - Several series in one folder become one series until the files are sorted into folders or moved by hand.
-- Manga named `v01`, `v02` without `ComicInfo.xml` is in the right order but has no numbers. We should come back to this before trackers (stage 5), because they need the number of a volume.
+- The title and numbers depend on all files in a folder, so a new file can change them for the whole folder.
+- Unrelated one-shots kept in one folder become one series until they are sorted or the setting above exists.
 - An ebook and an audiobook of one series meet only after the administrator joins their series.
 - A new table connects folders with series, and `file` gets a column for the file that replaces it.
 - A revision marker makes a replaced file certain, so step 5 of ADR-0008 (a suggestion for the administrator) isn't needed for it.
