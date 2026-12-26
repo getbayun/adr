@@ -81,3 +81,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0063](decisions/0063-accessibility.md) | Accessibility is a requirement | Proposed |
 | [0064](decisions/0064-strict-tables-and-time.md) | Strict tables and time in milliseconds | Accepted |
 | [0065](decisions/0065-cataloguing-cbz.md) | How a CBZ file gets into the catalogue | Accepted |
+| [0066](decisions/0066-notify-licenses.md) | CC0-1.0 and BSL-1.0 for folder watching | Accepted |
