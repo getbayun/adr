@@ -11,9 +11,11 @@ Volume 12 and chapter 12 are also different things, but the database saves only 
 
 Folder names can state a range of years, such as `(2018-2026)`. ADR-0065 keeps a single year in the title and says nothing about ranges.
 
+Some titles have brackets of their own, such as "Rent-a-(Really Shy!)-Girlfriend". ADR-0065 leaves out all text in brackets.
+
 ## Decision
 
-This adds to ADR-0065. Everything else there stays, except for the one change marked below.
+This adds to ADR-0065. Everything else there stays, except for the two changes marked below.
 
 **Volume or chapter**
 
@@ -31,6 +33,10 @@ This adds to ADR-0065. Everything else there stays, except for the one change ma
 - A range of years in the folder's name gives its first year: `Mars Chronicle (2018-2026)` has the title "Mars Chronicle (2018)".
 - When `ComicInfo.xml` has no date, a single year in brackets in the file name is the date of the edition: `v10 (2025)` was published in 2025.
 - The years of a series, from the oldest to the newest, are computed from the dates of its editions when they are needed. They aren't saved, and they don't say whether the series is finished.
+
+**Brackets**
+
+- **Change to ADR-0065:** brackets with text directly on both sides, without a space or `_`, belong to the title. In `Rent-a-(Really Shy!)-Girlfriend (Digital) (Stick)`, only `(Digital)` and `(Stick)` are left out.
 
 ## Options considered
 
