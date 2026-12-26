@@ -5,11 +5,47 @@
 
 ## Context
 
-The scanner has to turn a file into a series, a work and an edition (ADR-0007). `ComicInfo.xml` helps, but many files don't have it, and its `Volume` field means different things: a volume of a manga, or the year or number of a run of a US comic. Series are shared across the server, and different series can have the same title.
+The scanner has to turn a file into a series, a work and an edition (ADR-0007). When the name of a series decides which files belong together, two problems follow: different series with the same name are joined, and one series falls apart when a few files spell its name differently. People already sort their comics into folders, usually one folder for each series. Metadata and file names are much less reliable, especially in comics.
 
 ## Decision
 
-Every new file becomes a new work with one edition and one CBZ rendition. The scanner never merges works on its own.
+**The folder decides what belongs together. Metadata only describes it.**
+
+Every new file becomes a new work with one edition and one CBZ rendition.
+
+**Series**
+
+- One folder is one series: the folder that directly contains the file. Its title is the folder's name.
+- `Series` in `ComicInfo.xml` never moves a file to another series and never splits a folder.
+- The exception is the library's root folder, where loose files of many series lie together. There, files of the same library with the same `Series` form a series. A file without it has no series.
+- The scanner never joins two folders, also when their names are the same. The server may suggest it, and the administrator decides.
+- The database remembers which folder leads to which series. When the administrator joins two folders, both lead to one series, and a rescan keeps that.
+- When a folder is renamed or moved, its series goes with it: a folder that isn't known yet and receives files moved from a folder that no longer has any takes over its series.
+- A file moved to another folder joins the series of that folder. A work whose series was set by hand stays where it was put.
+
+**Number in the series**
+
+1. `Number` from `ComicInfo.xml`.
+2. `Volume` from `ComicInfo.xml`, when it doesn't look like a year (1900–2100).
+3. The file name, only when it is unambiguous:
+   - Text in brackets is left out first, so tags such as `(c2c)` ("cover to cover") or `(2016)` mean nothing. Then the folder's name is left out from the beginning.
+   - A number counts only as a separate word. It can follow `#`, `c`, `ch`, `chapter`, `no` or `nr`, and a number marked this way wins over others.
+   - `v2`, `vol 2` and similar never count, because in comics they can mean a volume, a run of the series or a version of the scan. A year and the total in "3 of 6" don't count either.
+   - When exactly one number is left, it is the number.
+4. Otherwise the work has no number. It is sorted by its file name in natural order, so 2 comes before 10.
+
+| File in the folder "Saga" | Number |
+|---|---|
+| `Saga 003 (2012) (c2c).cbz` | 3 |
+| `Saga #10.5.cbz` | 10.5 |
+| `Saga v2 003.cbz` | 3 |
+| `Saga c012 v03.cbz` | 12 |
+| `Saga 03 (of 06).cbz`, `Saga 03 of 06.cbz` | 3 |
+| `Saga c2c.cbz` | none |
+| `Saga v03.cbz` | none, sorted by name |
+| `Saga 2016 Annual.cbz` | none |
+| `Saga 1 2.cbz` | none |
+| `100 Bullets 05.cbz` in the folder "100 Bullets" | 5 |
 
 **Work and edition**
 
@@ -18,38 +54,26 @@ Every new file becomes a new work with one edition and one CBZ rendition. The sc
 - The kind is `magazine` in a magazine library and `comic` in any other (ADR-0021).
 - `Manga` with the value `YesAndRightToLeft` is saved in the manifest as the reading direction, so that the reader can use it later without opening the file.
 
-**Series**
-
-- The series is `Series`. Without it, it is the name of the folder that contains the file. A file directly in the library's root folder has no series then.
-- When `Volume` looks like a year (1900–2100), it becomes part of the series title, such as "Batman (2016)". This keeps runs of a US comic apart.
-- A file joins an existing series when the title is the same, ignoring case and surrounding spaces, and the series already contains the same kind of content. Otherwise it gets a new series. So a novel and a manga with the same title stay apart.
-
-**Number**
-
-1. `Number`.
-2. `Volume`, when it doesn't look like a year.
-3. The last number in the file name, after leaving out text in brackets, so "Saga 03 (2012).cbz" is 3.
-4. Otherwise none.
-
 **Rescan**
 
-- When the content of a file changes, the title, series, number and edition data are read again. Fields in `locked_fields` stay (ADR-0026).
+- When the content of a file changes, its title, number and edition data are read again. Fields in `locked_fields` stay (ADR-0026).
 - A damaged file, or one whose `ComicInfo.xml` can't be read, keeps the data it already had.
-- `work` and `series` have no locked fields yet. They have to get them in the same change that lets people edit them.
+- `work`, `series` and the place of a work in a series can't be locked yet. They have to get a lock in the same change that lets people edit them.
 - The scanner doesn't delete a series that became empty. The catalogue hides it, just as it hides a work without files.
 
 ## Options considered
 
-- `ComicInfo.xml` only: no guessing, but a library without metadata would be a flat list of files.
-- Folders only: predictable, but ignores data that people have already corrected.
-- Series separate for each library: fewer wrong matches, but an ebook and an audiobook of one series could never meet (ADR-0007).
-- `Volume` always as a separate series: right for US comics, but every volume of a manga would become a series.
-- Reading more from file names, such as the title and the year: every group names files differently, so mistakes would be common.
+- The name of the series from `ComicInfo.xml` decides: works for carefully tagged files. One different spelling splits a series, and two series with the same name are joined.
+- Metadata splits a folder when its files disagree: helps with folders that hold several series, but one wrong tag would split a good series. Marking a folder as mixed by hand can be added later.
+- Taking `v2` from the file name as the volume: right for most manga, wrong for many comics. No number is easier to correct than a wrong one.
+- The top folder of the library as the series: handles subfolders, but fails when the top level is a publisher or an author.
 
 ## Consequences
 
-- A library sorted into folders works without any metadata.
-- Two runs of a US comic marked `Volume` 1 and 2 end up in one series with repeated numbers. The user has to split them.
-- Two different series with the same title and kind are joined. The user has to split them.
-- A chapter with both `Number` and `Volume` loses the information about its volume. We can add it when there is a place for it.
+- A library with one folder for each series works without any metadata, and bad metadata can't break it.
+- Subfolders such as "Specials" become separate series until the administrator joins them.
+- Several series in one folder become one series until the files are sorted into folders or moved by hand.
+- Manga named `v01`, `v02` without `ComicInfo.xml` is in the right order but has no numbers. We should come back to this before trackers (stage 5), because they need the number of a volume.
+- An ebook and an audiobook of one series meet only after the administrator joins their series.
+- A new table connects folders with series.
 - `AlternateSeries` and story arcs aren't read yet.
