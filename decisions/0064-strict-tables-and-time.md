@@ -1,6 +1,6 @@
 # ADR-0064: Strict tables and time in milliseconds
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-26
 
 ## Context

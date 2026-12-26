@@ -79,4 +79,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0061](decisions/0061-public-content-in-english.md) | Everything public is in English | Accepted |
 | [0062](decisions/0062-code-quality.md) | Clear, readable and testable code | Accepted |
 | [0063](decisions/0063-accessibility.md) | Accessibility is a requirement | Proposed |
-| [0064](decisions/0064-strict-tables-and-time.md) | Strict tables and time in milliseconds | Proposed |
+| [0064](decisions/0064-strict-tables-and-time.md) | Strict tables and time in milliseconds | Accepted |
