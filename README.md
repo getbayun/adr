@@ -88,3 +88,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0070](decisions/0070-pages-and-permanent-ids.md) | A table of pages and permanent IDs | Accepted |
 | [0071](decisions/0071-api-rules.md) | Rules of the API | Accepted |
 | [0072](decisions/0072-running-the-server.md) | Running the server | Accepted |
+| [0073](decisions/0073-scan-queue-and-quiet-hours.md) | Scan queue and quiet hours | Accepted |
