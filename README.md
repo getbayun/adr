@@ -86,3 +86,5 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0068](decisions/0068-unusual-names.md) | Brackets, volumes and ranges in names | Accepted |
 | [0069](decisions/0069-cbz-fingerprint.md) | A CBZ is recognised by its list of contents | Accepted |
 | [0070](decisions/0070-pages-and-permanent-ids.md) | A table of pages and permanent IDs | Accepted |
+| [0071](decisions/0071-api-rules.md) | Rules of the API | Proposed |
+| [0072](decisions/0072-running-the-server.md) | Running the server | Proposed |
