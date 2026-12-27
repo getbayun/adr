@@ -9,7 +9,7 @@ ADR-0017 says that thumbnails are created once, during the scan, when the file i
 
 An image can have a small file and a huge number of pixels. Unpacking it can take all the memory of the server and stop it.
 
-We created thumbnails of 333 real covers on one processor core. One took about 80 ms on average, without waiting for the disk, and the largest had 32 million pixels. We also unpacked made-up images:
+We created thumbnails of the covers of 333 real comics on one processor core. All but one worked, and that one was AVIF. Each took about 80 ms on average, without waiting for the disk, and the largest had 32 million pixels. We also unpacked made-up images:
 
 | Image | Memory with the file and making it smaller |
 |---|---|
