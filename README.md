@@ -83,3 +83,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0065](decisions/0065-cataloguing-cbz.md) | How a CBZ file gets into the catalogue | Accepted |
 | [0066](decisions/0066-notify-licenses.md) | CC0-1.0 and BSL-1.0 for folder watching | Accepted |
 | [0067](decisions/0067-volumes-and-chapters.md) | Volumes and chapters in one series | Accepted |
+| [0068](decisions/0068-unusual-names.md) | Brackets, volumes and ranges in names | Proposed |
