@@ -5,7 +5,7 @@
 
 ## Context
 
-One world can span many series. "Doctor Who" is books, audiobooks, a magazine and comics. A relation from ADR-0039 connects only two series, and a collection belongs to a profile.
+One world can span many series. "Clockwork Harbor" is books, audiobooks, a magazine and comics. A relation from ADR-0039 connects only two series, and a collection belongs to a profile.
 
 ## Decision
 
