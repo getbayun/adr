@@ -1,6 +1,6 @@
 # ADR-0067: Volumes and chapters in one series
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context
