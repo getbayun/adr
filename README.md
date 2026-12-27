@@ -84,3 +84,5 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0066](decisions/0066-notify-licenses.md) | CC0-1.0 and BSL-1.0 for folder watching | Accepted |
 | [0067](decisions/0067-volumes-and-chapters.md) | Volumes and chapters in one series | Accepted |
 | [0068](decisions/0068-unusual-names.md) | Brackets, volumes and ranges in names | Accepted |
+| [0069](decisions/0069-cbz-fingerprint.md) | A CBZ is recognised by its list of contents | Proposed |
+| [0070](decisions/0070-pages-and-permanent-ids.md) | A table of pages and permanent IDs | Proposed |
