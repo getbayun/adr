@@ -93,3 +93,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0075](decisions/0075-pages-without-jpeg-xl.md) | Pages for devices without JPEG XL | Accepted |
 | [0076](decisions/0076-titles-and-search.md) | More titles of a series, and search | Accepted |
 | [0077](decisions/0077-progress-and-readings.md) | How progress becomes a reading | Accepted |
+| [0078](decisions/0078-mihon-extension.md) | How the Mihon extension works | Proposed |
