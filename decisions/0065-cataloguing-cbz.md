@@ -34,9 +34,9 @@ The title is only what people see. Changing it never changes which files belong 
 3. The names of the files, when the part before the number is the same in all of them and is the folder's name with something added. People shorten folder names because of the limit on the length of a path in Windows.
 4. The folder's name.
 
-Text in brackets is left out of names, because it usually describes the scan. A year stays, so "Batman (2016)" keeps its title.
+Text in brackets is left out of names, because it usually describes the scan. A year stays, so "Harborwatch (2016)" keeps its title.
 
-Example: the folder `Backstabbed in a Backwater Dungeon (Digital) (1r0n, Ushi)` holds files such as `Backstabbed in a Backwater Dungeon - My Party Tried to Kill Me, But Thanks to an Infinite Gacha I Got LVL 9999 Friends and Am Out For Revenge c098 (2024) (Digital) (Rillant).cbz`. The title is the long one from the files, and the number is 98.
+Example: the folder `Marooned in a Lighthouse Kitchen (Digital) (Scan, Group)` holds files such as `Marooned in a Lighthouse Kitchen - My Crew Sailed Off Without Me, But Thanks to an Endless Pantry I Got LVL 9999 Soup and Am Out For Dessert c098 (2024) (Digital) (Group).cbz`. The title is the long one from the files, and the number is 98.
 
 **Number in the series**
 
@@ -49,21 +49,21 @@ Example: the folder `Backstabbed in a Backwater Dungeon (Digital) (1r0n, Ushi)` 
    - When exactly one number is left, it is the number.
 4. Otherwise the work has no number. It is sorted by its file name in natural order, so 2 comes before 10.
 
-| File in the folder "Saga" | Number |
+| File in the folder "Senvar" | Number |
 |---|---|
-| `Saga 003 (2012) (c2c).cbz` | 3 |
-| `Saga #10.5.cbz` | 10.5 |
-| `Saga v2 003.cbz` | 3 |
-| `Saga c012 v03.cbz` | 12 |
-| `Saga 003 r1.cbz`, `Saga 003 f2.cbz` | 3 |
-| `Saga 03 (of 06).cbz`, `Saga 03 of 06.cbz` | 3 |
-| `Saga c001.2.cbz` | 1.2 |
-| `Saga c2c.cbz` | none |
-| `Saga v03.cbz` alone | none |
-| `Saga v01.cbz` and `Saga v02.cbz`, nothing else | 1 and 2 |
-| `Saga 2016 Annual.cbz` | none |
-| `Saga 1 2.cbz` | none |
-| `100 Bullets 05.cbz` in the folder "100 Bullets" | 5 |
+| `Senvar 003 (2012) (c2c).cbz` | 3 |
+| `Senvar #10.5.cbz` | 10.5 |
+| `Senvar v2 003.cbz` | 3 |
+| `Senvar c012 v03.cbz` | 12 |
+| `Senvar 003 r1.cbz`, `Senvar 003 f2.cbz` | 3 |
+| `Senvar 03 (of 06).cbz`, `Senvar 03 of 06.cbz` | 3 |
+| `Senvar c001.2.cbz` | 1.2 |
+| `Senvar c2c.cbz` | none |
+| `Senvar v03.cbz` alone | none |
+| `Senvar v01.cbz` and `Senvar v02.cbz`, nothing else | 1 and 2 |
+| `Senvar 2016 Annual.cbz` | none |
+| `Senvar 1 2.cbz` | none |
+| `100 Lanterns 05.cbz` in the folder "100 Lanterns" | 5 |
 
 **Parts of a chapter and specials**
 
@@ -74,7 +74,7 @@ Example: the folder `Backstabbed in a Backwater Dungeon (Digital) (1r0n, Ushi)` 
 
 **Revisions of a scan**
 
-- Two files in one folder are revisions of one comic when their names are the same apart from a revision marker after the number: `r2`, `f2` or `v2`, also in brackets. No marker means the first one. So `Saga 003.cbz` and `Saga 003 r2.cbz` are one comic, and `Saga v1 003.cbz` and `Saga v2 003.cbz` are two.
+- Two files in one folder are revisions of one comic when their names are the same apart from a revision marker after the number: `r2`, `f2` or `v2`, also in brackets. No marker means the first one. So `Senvar 003.cbz` and `Senvar 003 r2.cbz` are one comic, and `Senvar v1 003.cbz` and `Senvar v2 003.cbz` are two.
 - The newest revision always wins, and the scan reports a warning. The catalogue has one work with one rendition, and the older file is saved as replaced by the newer one. Progress stays with the rendition (ADR-0008).
 - It works the same when the older file is already gone. When the newest file disappears, the next newest takes its place.
 - Files with the same number and other differences in their names stay separate works, each with its own progress, and the scan reports a warning. The same goes for different markers, such as `r2` and `f1`, because their order isn't known.
