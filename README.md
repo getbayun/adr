@@ -58,7 +58,7 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0040](decisions/0040-saved-filters.md) | Saved filters | Open |
 | [0041](decisions/0041-reading-history.md) | Reading history | Accepted |
 | [0042](decisions/0042-detecting-file-changes.md) | Detecting file changes | Accepted |
-| [0043](decisions/0043-backups.md) | Backups | Proposed |
+| [0043](decisions/0043-backups.md) | Backups | Accepted |
 | [0044](decisions/0044-reader-settings.md) | Reader settings | Proposed |
 | [0045](decisions/0045-online-metadata.md) | Online metadata | Proposed |
 | [0046](decisions/0046-review-queue.md) | Review queue for new files | Proposed |
