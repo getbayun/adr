@@ -1,6 +1,6 @@
 # ADR-0074: Creating thumbnails
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context

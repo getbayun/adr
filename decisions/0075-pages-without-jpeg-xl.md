@@ -1,6 +1,6 @@
 # ADR-0075: Pages for devices without JPEG XL
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context
