@@ -1,6 +1,6 @@
 # ADR-0063: Accessibility is a requirement
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-26
 
 ## Context
@@ -24,7 +24,8 @@ The app and website meet **WCAG 2.2 level AA**. A feature that doesn't isn't fin
 **Testing**
 
 - Widget tests check labels, touch target sizes and contrast in CI.
-- Before a stage closes, we go through its main paths with TalkBack, VoiceOver and, on the web, NVDA, and with a keyboard only.
+- Before a stage closes, we go through its main paths with TalkBack and, on the web, NVDA, and with a keyboard only.
+- The app has no releases for iOS and macOS at first. Before the first one, we go through the same paths with VoiceOver.
 - An accessibility bug that blocks a main path blocks a release.
 
 ## Options considered
