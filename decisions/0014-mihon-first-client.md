@@ -1,6 +1,6 @@
 # ADR-0014: Mihon as the first client
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-26
 
 ## Context

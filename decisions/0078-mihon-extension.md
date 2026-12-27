@@ -1,6 +1,6 @@
 # ADR-0078: How the Mihon extension works
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context

@@ -29,7 +29,7 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0011](decisions/0011-rest-openapi.md) | REST and OpenAPI | Accepted |
 | [0012](decisions/0012-device-tokens.md) | Device tokens | Accepted |
 | [0013](decisions/0013-cbz-only-mvp.md) | CBZ-only MVP | Accepted |
-| [0014](decisions/0014-mihon-first-client.md) | Mihon as the first client | Proposed |
+| [0014](decisions/0014-mihon-first-client.md) | Mihon as the first client | Accepted |
 | [0015](decisions/0015-modular-monolith.md) | Modular monolith | Accepted |
 | [0016](decisions/0016-dependency-licenses.md) | Dependency licenses | Accepted |
 | [0017](decisions/0017-pages-and-thumbnails.md) | Pages and thumbnails | Accepted |
@@ -93,4 +93,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0075](decisions/0075-pages-without-jpeg-xl.md) | Pages for devices without JPEG XL | Accepted |
 | [0076](decisions/0076-titles-and-search.md) | More titles of a series, and search | Accepted |
 | [0077](decisions/0077-progress-and-readings.md) | How progress becomes a reading | Accepted |
-| [0078](decisions/0078-mihon-extension.md) | How the Mihon extension works | Proposed |
+| [0078](decisions/0078-mihon-extension.md) | How the Mihon extension works | Accepted |
