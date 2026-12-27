@@ -1,6 +1,6 @@
 # ADR-0076: More titles of a series, and search
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context
