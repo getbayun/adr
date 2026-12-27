@@ -94,3 +94,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0076](decisions/0076-titles-and-search.md) | More titles of a series, and search | Accepted |
 | [0077](decisions/0077-progress-and-readings.md) | How progress becomes a reading | Accepted |
 | [0078](decisions/0078-mihon-extension.md) | How the Mihon extension works | Accepted |
+| [0079](decisions/0079-publishing-the-mihon-extension.md) | Publishing the Mihon extension | Accepted |
