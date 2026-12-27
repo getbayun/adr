@@ -26,6 +26,7 @@ This adds to ADR-0065. Everything else there stays, except for the two changes m
 - In a folder without marked chapters, the cautious rule from ADR-0065 stays, because in comics `vX` can mean anything.
 - In a series, volumes come first, then chapters together with numbers of an unknown unit, then works without a number.
 - The warning about the same number treats an unknown unit as a chapter: `003` and `c003` cause it, and `v03` and `c003` don't.
+- When a folder has marked chapters, the scan reports files whose name has a number without a marker, such as `003`, just as it reports skipped CBR files. They still go into the library, in order with the chapters. In a folder without marked chapters, a number alone is normal and isn't reported.
 - The server doesn't guess which chapters a volume contains. When it is known, it goes to the coverage of the edition, which already has the same units (ADR-0026).
 
 **Years**
