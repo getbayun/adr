@@ -1,6 +1,6 @@
 # ADR-0070: A table of pages and permanent IDs
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context

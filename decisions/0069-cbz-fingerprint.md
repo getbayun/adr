@@ -1,6 +1,6 @@
 # ADR-0069: A CBZ is recognised by its list of contents
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context
