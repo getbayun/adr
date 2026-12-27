@@ -1,6 +1,6 @@
 # ADR-0077: How progress becomes a reading
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context

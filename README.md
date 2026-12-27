@@ -92,4 +92,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0074](decisions/0074-creating-thumbnails.md) | Creating thumbnails | Accepted |
 | [0075](decisions/0075-pages-without-jpeg-xl.md) | Pages for devices without JPEG XL | Accepted |
 | [0076](decisions/0076-titles-and-search.md) | More titles of a series, and search | Accepted |
-| [0077](decisions/0077-progress-and-readings.md) | How progress becomes a reading | Proposed |
+| [0077](decisions/0077-progress-and-readings.md) | How progress becomes a reading | Accepted |
