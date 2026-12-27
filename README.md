@@ -89,4 +89,6 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0071](decisions/0071-api-rules.md) | Rules of the API | Accepted |
 | [0072](decisions/0072-running-the-server.md) | Running the server | Accepted |
 | [0073](decisions/0073-scan-queue-and-quiet-hours.md) | Scan queue, quiet hours and the list of jobs | Accepted |
+| [0074](decisions/0074-creating-thumbnails.md) | Creating thumbnails | Accepted |
+| [0075](decisions/0075-pages-without-jpeg-xl.md) | Pages for devices without JPEG XL | Accepted |
 | [0076](decisions/0076-titles-and-search.md) | More titles of a series, and search | Accepted |
