@@ -1,6 +1,6 @@
 # ADR-0068: Brackets, volumes and ranges in names
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-27
 
 ## Context
