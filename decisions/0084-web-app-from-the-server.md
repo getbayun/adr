@@ -1,11 +1,11 @@
-# ADR-0083: The web app comes from the server
+# ADR-0084: The web app comes from the server
 
 - Status: Proposed
 - Date: 2026-12-28
 
 ## Context
 
-The web app needs an address. When it is the same as the address of the API, a cookie works (ADR-0082) and the browser needs no permissions between addresses. ADR-0012 also puts a code after `#` in a link, and the app now uses `#` for its screens.
+The web app needs an address. When it is the same as the address of the API, a cookie works (ADR-0083) and the browser needs no permissions between addresses. ADR-0012 also puts a code after `#` in a link, and the app now uses `#` for its screens.
 
 ## Decision
 

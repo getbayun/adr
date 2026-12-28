@@ -1,4 +1,4 @@
-# ADR-0082: Signing in in a browser
+# ADR-0083: Signing in in a browser
 
 - Status: Proposed
 - Date: 2026-12-28
@@ -29,7 +29,7 @@ ADR-0012 gives every device a token and leaves open how a browser keeps it. A ph
 
 ## Consequences
 
-- A script injected into the page can still act as the person while the page is open, but can't take the token away. ADR-0083 makes injecting harder.
+- A script injected into the page can still act as the person while the page is open, but can't take the token away. ADR-0084 makes injecting harder.
 - Browsers don't separate cookies by port. Another service on the same address gets the cookie when someone opens its page under `/api`. The documentation has to recommend a separate name for the server, such as `bayun.example.org`.
 - Without HTTPS the cookie travels unencrypted, just like the token does today (ADR-0072).
 - Checked on 2026-12-28 in Chrome: the limit of 400 days, cookies between ports, and that a request with an extra header is stopped by the browser.

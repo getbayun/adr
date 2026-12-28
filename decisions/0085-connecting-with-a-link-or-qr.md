@@ -1,4 +1,4 @@
-# ADR-0084: Connecting with a link or a QR code
+# ADR-0085: Connecting with a link or a QR code
 
 - Status: Proposed
 - Date: 2026-12-28
@@ -27,6 +27,6 @@ ADR-0012 describes a link with a one-time code. Someone has to create it, and th
 
 - The app needs no access to the camera.
 - One more tap than with a scanner in the app.
-- The link works only with a server that also serves the web app (ADR-0083). Otherwise the person pastes it.
+- The link works only with a server that also serves the web app (ADR-0084). Otherwise the person pastes it.
 - Another app on the phone could claim `bayun://` and take the code. The code works once and for 10 minutes, and the person sees which app opens.
 - Source: <https://developers.google.com/ml-kit/terms>
