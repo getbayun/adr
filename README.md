@@ -103,4 +103,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0085](decisions/0085-connecting-with-a-link-or-qr.md) | Connecting with a link or a QR code | Accepted |
 | [0086](decisions/0086-progress-in-lists.md) | Progress in lists, and what to read next | Accepted |
 | [0087](decisions/0087-fonts-for-other-scripts.md) | Fonts for other scripts in a browser | Accepted |
-| [0088](decisions/0088-app-releases-and-updates.md) | Releases and updates of the app | Proposed |
+| [0088](decisions/0088-app-releases-and-updates.md) | Releases and updates of the app | Accepted |

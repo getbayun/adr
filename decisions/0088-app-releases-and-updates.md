@@ -1,6 +1,6 @@
 # ADR-0088: Releases and updates of the app
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-28
 
 ## Context
