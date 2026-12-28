@@ -97,7 +97,8 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0079](decisions/0079-publishing-the-mihon-extension.md) | Publishing the Mihon extension | Accepted |
 | [0080](decisions/0080-app-packages.md) | What the app is built from | Accepted |
 | [0081](decisions/0081-app-code-layout.md) | Layout of the app's code | Accepted |
+| [0082](decisions/0082-own-expressive-components.md) | Our own Material 3 Expressive components | Accepted |
 | [0083](decisions/0083-sign-in-in-a-browser.md) | Signing in in a browser | Accepted |
 | [0084](decisions/0084-web-app-from-the-server.md) | The web app comes from the server | Accepted |
 | [0085](decisions/0085-connecting-with-a-link-or-qr.md) | Connecting with a link or a QR code | Accepted |
-| [0082](decisions/0082-own-expressive-components.md) | Our own Material 3 Expressive components | Accepted |
+| [0086](decisions/0086-progress-in-lists.md) | Progress in lists, and what to read next | Accepted |
