@@ -1,6 +1,6 @@
 # ADR-0082: Our own Material 3 Expressive components
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-28
 
 ## Context
