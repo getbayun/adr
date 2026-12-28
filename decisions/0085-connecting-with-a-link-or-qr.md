@@ -1,6 +1,6 @@
 # ADR-0085: Connecting with a link or a QR code
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-28
 
 ## Context

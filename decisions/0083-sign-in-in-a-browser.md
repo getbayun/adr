@@ -1,6 +1,6 @@
 # ADR-0083: Signing in in a browser
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-28
 
 ## Context

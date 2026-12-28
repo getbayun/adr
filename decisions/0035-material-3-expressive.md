@@ -12,9 +12,9 @@ The owner proposed going straight to Material 3 Expressive (M3E). State checked 
 - We design in M3E from the start: large corner radii, grouped lists, buttons that change shape when pressed, spring-based motion.
 - We use `material_ui`, not `package:flutter/material.dart`.
 - What `material_ui` lacks comes from `packages/design`. Screens take it only from there, so switching to an official component later doesn't touch the screens.
-- For a component we look in this order: an expressive one in `material_ui`, a single widget from the community package `material_3_expressive`, the plain one in `material_ui`, our own code. The theme always comes from `material_ui`.
+- For a component we look in this order: an expressive one in `material_ui`, a single widget from the community package `material_3_expressive`, our own port in `packages/m3e` (ADR-0082), the plain one in `material_ui`. The theme always comes from `material_ui`.
 - A widget from `material_3_expressive` is wrapped in `packages/design`, and no other package may import it. Before we use it, it has to pass the same checks as our own: keyboard, screen reader, 200% text and both themes. If it fails, we take the next option.
-- The navigation bar and rail are the first case: we try the expressive ones, and the plain ones from `material_ui` are the fallback.
+- The navigation bar and rail are the first case: the bar is the plain one from `material_ui`, and the rail is our own.
 - M3E is the base, and the bookshelf from ADR-0030 is the identity. The colours are ours. Colours from the Android wallpaper can be an option, never the default.
 - Decorative motion turns off when the system asks for reduced motion. Readers have no decorative animations.
 

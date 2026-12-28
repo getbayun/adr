@@ -1,6 +1,6 @@
 # ADR-0084: The web app comes from the server
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-28
 
 ## Context
