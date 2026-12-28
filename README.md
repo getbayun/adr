@@ -45,12 +45,12 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0027](decisions/0027-tracker-architecture.md) | Tracker architecture | Proposed |
 | [0028](decisions/0028-mangabaka-first-tracker.md) | MangaBaka as the first tracker | Proposed |
 | [0029](decisions/0029-tracker-secrets.md) | Storing tracker tokens | Proposed |
-| [0030](decisions/0030-visual-language.md) | Visual language of the app | Proposed |
-| [0031](decisions/0031-navigation.md) | Navigation and layout on different screens | Proposed |
+| [0030](decisions/0030-visual-language.md) | Visual language of the app | Accepted |
+| [0031](decisions/0031-navigation.md) | Navigation and layout on different screens | Accepted |
 | [0032](decisions/0032-accounts-and-profiles.md) | Accounts and profiles | Accepted |
 | [0033](decisions/0033-roles-and-access.md) | Roles and library access | Accepted |
 | [0034](decisions/0034-clean-room-scope.md) | The clean room covers every similar project | Accepted |
-| [0035](decisions/0035-material-3-expressive.md) | Theme based on Material 3 Expressive | Proposed |
+| [0035](decisions/0035-material-3-expressive.md) | Theme based on Material 3 Expressive | Accepted |
 | [0036](decisions/0036-accept-ideas-list.md) | Accepting the list of ideas | Accepted |
 | [0037](decisions/0037-podcasts-and-magazines.md) | Podcasts and magazines in the model, support later | Accepted |
 | [0038](decisions/0038-podcast-and-magazine-model.md) | Podcast and magazine model | Accepted |
@@ -95,3 +95,5 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0077](decisions/0077-progress-and-readings.md) | How progress becomes a reading | Accepted |
 | [0078](decisions/0078-mihon-extension.md) | How the Mihon extension works | Accepted |
 | [0079](decisions/0079-publishing-the-mihon-extension.md) | Publishing the Mihon extension | Accepted |
+| [0080](decisions/0080-app-packages.md) | What the app is built from | Accepted |
+| [0081](decisions/0081-app-code-layout.md) | Layout of the app's code | Accepted |
