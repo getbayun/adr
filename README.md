@@ -102,3 +102,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0084](decisions/0084-web-app-from-the-server.md) | The web app comes from the server | Accepted |
 | [0085](decisions/0085-connecting-with-a-link-or-qr.md) | Connecting with a link or a QR code | Accepted |
 | [0086](decisions/0086-progress-in-lists.md) | Progress in lists, and what to read next | Accepted |
+| [0087](decisions/0087-fonts-for-other-scripts.md) | Fonts for other scripts in a browser | Accepted |
