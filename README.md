@@ -97,3 +97,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0079](decisions/0079-publishing-the-mihon-extension.md) | Publishing the Mihon extension | Accepted |
 | [0080](decisions/0080-app-packages.md) | What the app is built from | Accepted |
 | [0081](decisions/0081-app-code-layout.md) | Layout of the app's code | Accepted |
+| [0082](decisions/0082-own-expressive-components.md) | Our own Material 3 Expressive components | Accepted |
