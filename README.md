@@ -20,7 +20,7 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0002](decisions/0002-clean-room.md) | Clean room | Accepted |
 | [0003](decisions/0003-rust-axum-server.md) | Server in Rust with Axum | Accepted |
 | [0004](decisions/0004-flutter-mobile-app.md) | Mobile app in Flutter | Accepted |
-| [0005](decisions/0005-flutter-web.md) | Web app in Flutter Web | Proposed |
+| [0005](decisions/0005-flutter-web.md) | Web app in Flutter Web | Accepted |
 | [0006](decisions/0006-sqlite-sqlx.md) | SQLite with SQLx | Accepted |
 | [0007](decisions/0007-data-model.md) | Data model | Accepted |
 | [0008](decisions/0008-file-identity.md) | File identity | Accepted |
