@@ -29,6 +29,7 @@ apps/client/
   e2e/               browser, axe and NVDA
 packages/
   design/            theme, focus ring, cover, components (ADR-0035)
+  m3e/               expressive components ported from Compose (ADR-0082)
   api_client/        generated from openapi.json
 ```
 
