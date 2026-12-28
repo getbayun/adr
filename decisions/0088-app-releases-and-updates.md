@@ -33,6 +33,7 @@ The app comes from GitHub and the server from its owner, so the app can be newer
 - A new version is only a mark in the settings. Nothing is downloaded or installed until the person chooses it, and nothing interrupts reading.
 - The app downloads with `background_downloader` (ADR-0080), compares the size and SHA-256, and gives the file to Android's `PackageInstaller`. Android refuses an APK with another key or a lower version code.
 - The app asks for an update without a question, which Android can allow from version 12. It always handles the case when Android asks.
+- For now the app isn't registered with Google, and the owner opens no account there. When Google's verification of developers reaches files downloaded directly, a person has to allow unregistered apps in the phone once. The app and the instructions for installing it explain how. When Android refuses an update for this reason, the app says so instead of showing a general error.
 - The installer is a small Kotlin plugin of our own in `packages/`. Only `data` uses it (ADR-0081).
 
 **Other systems**
@@ -50,12 +51,14 @@ The app comes from GitHub and the server from its owner, so the app can be newer
 - **Separate versions of the server and the app:** a small fix of the app wouldn't touch the server, but people would have to know which pairs fit.
 - **Downloading in the background:** fewer steps, but it uses data and battery without being asked. It can come later as a choice.
 - **A separate channel for tests:** every 0.x release is a test. We come back to this before 1.0.
+- **Registering the app with Google now:** no unlocking for anyone, but the owner would give Google personal data before the app has users.
 - **Only Google Play:** no code of our own, but it needs an account and a review of each version. If the app goes there, it needs a build without its own installer.
 
 ## Consequences
 
 - An app with the debug key has to be removed once, and the device connected again. When the new key is lost, everyone has to do the same.
 - GitHub sees the address of a person who checks for updates, as with the Mihon extension (ADR-0079).
-- **Google's verification of developers is the main risk.** From January 2027 it spreads to all countries and, over several months, to all sources of apps. There is no date yet for files downloaded directly. After it, an app that isn't registered can be installed or updated only with ADB or after a person unlocks this in the phone. Registering needs an account of the owner. We check the state again before the first public release.
-- To check on a phone and a tablet: an update from one release to the next, whether the system asks, no network, a broken download, another key, a server that is too old, and that the connection and settings stay.
-- Sources, read on 2026-12-28: [conditions for an update without a question](https://github.com/aosp-mirror/platform_frameworks_base/blob/master/core/java/android/content/pm/PackageInstaller.java), [verification in 2027](https://developer.android.com/blog/posts/android-developer-verification-2027), [its FAQ](https://developer.android.com/developer-verification/guides/faq), [AltStore sources](https://faq.altstore.io/developers/make-a-source).
+- **Google's verification of developers will make installing harder.** From January 2027 it spreads to all countries and, over several months, to all sources of apps. There is no date yet for files downloaded directly. To allow unregistered apps, a person turns on developer mode, restarts the phone, waits 24 hours and confirms. They can allow it for seven days or without a limit. After seven days updates stop again, so the instructions recommend no limit. ADB works without any of this.
+- We come back to registering before the first public release. A free account covers up to 50 devices, and a full one costs 25 USD and needs an identity document.
+- To check on a phone and a tablet: an update from one release to the next, whether the system asks, no network, a broken download, another key, a server that is too old, a phone that doesn't allow unregistered apps, and that the connection and settings stay.
+- Sources, read on 2026-12-28: [conditions for an update without a question](https://github.com/aosp-mirror/platform_frameworks_base/blob/master/core/java/android/content/pm/PackageInstaller.java), [verification in 2027](https://developer.android.com/blog/posts/android-developer-verification-2027), [its FAQ](https://developer.android.com/developer-verification/guides/faq), [steps to allow unregistered apps](https://ppc.land/google-wants-a-name-behind-every-android-app-by-march-2027/), [AltStore sources](https://faq.altstore.io/developers/make-a-source).
