@@ -25,8 +25,8 @@ The app shows comics but can't open them yet. The reader has to work for manga, 
 - A tap on the left or right third of the screen turns the page in that direction, and so does a swipe. From right to left, the left side leads forward.
 - In a strip a tap moves by a little less than a screen: left third back, right third forward.
 - A tap in the middle shows and hides the menu.
-- Two fingers or a double tap zoom in. A setting stops a page from getting smaller than the screen.
-- Keys: the arrows work like the sides of the screen, Space and Page Down lead forward, Page Up back, Home and End to the ends, Enter shows the menu, and Escape hides it or closes the reader.
+- Two fingers zoom in, and so does a double tap in the middle. On the sides it only turns two pages, because a turn there would otherwise wait for a second tap. A setting stops a page from getting smaller than the screen.
+- Keys: the left and right arrows work like the sides of the screen, the arrow down leads forward and the arrow up back, Space and Page Down lead forward, Page Up back, Home and End to the ends, Enter shows the menu, and Escape hides it or closes the reader.
 - Every move works without an animation and without scrolling by hand. An e-ink screen needs that.
 
 **Menu**
@@ -50,7 +50,7 @@ The app shows comics but can't open them yet. The reader has to work for manga, 
 
 - The app loads a few next pages and the previous one in advance. It decodes an image to the size it needs, because a large page takes tens of megabytes of memory at full size.
 - It sends the place after a short pause in turning pages, and when the reader closes or the app goes to the background. In a strip the place is the page in the middle of the screen, and the end of the strip is the last page.
-- It sends a session at the end of reading (ADR-0077). A break longer than 5 minutes ends a session.
+- It sends a session at the end of reading (ADR-0077). A break longer than 5 minutes ends a session, and so does leaving the app, because the system may close it at any time.
 - When the server can't be reached, the reader keeps the last place and tries again. Reading without a connection comes in the next step.
 
 **Other formats later**
