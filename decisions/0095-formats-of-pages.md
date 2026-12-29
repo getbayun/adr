@@ -1,6 +1,6 @@
 # ADR-0095: The client says which image formats it can show
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-29
 
 ## Context
