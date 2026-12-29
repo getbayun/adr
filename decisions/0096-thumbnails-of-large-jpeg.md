@@ -1,6 +1,6 @@
 # ADR-0096: Thumbnails of large JPEG pages
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-29
 
 ## Context
@@ -42,5 +42,5 @@ A progressive JPEG still needs a lot of memory, whatever the library. It comes i
 
 - In the comic from the beginning, 37 of the 42 pages get a thumbnail. The other five have between 52 and 67 million pixels in full colour and need 340 to 460 MB, so they keep the picture that says there is no thumbnail.
 - Thumbnails of usual pages are made several times faster too.
-- PNG, WebP and JPEG XL don't have such a shortcut, so nothing changes for them.
+- PNG, WebP and JPEG XL don't have such a shortcut, so nothing changes for them. We will come back to the time it takes to make and load images.
 - We have to keep `zune-jpeg` in the same version as our image library, or the server would have two copies of it.

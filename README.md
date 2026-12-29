@@ -111,4 +111,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0093](decisions/0093-thumbnails-of-pages.md) | Thumbnails of pages | Accepted |
 | [0094](decisions/0094-bayun-dev.md) | Bayun Dev, a second app with early versions | Accepted |
 | [0095](decisions/0095-formats-of-pages.md) | The client says which image formats it can show | Accepted |
-| [0096](decisions/0096-thumbnails-of-large-jpeg.md) | Thumbnails of large JPEG pages | Proposed |
+| [0096](decisions/0096-thumbnails-of-large-jpeg.md) | Thumbnails of large JPEG pages | Accepted |
