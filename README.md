@@ -112,3 +112,5 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0094](decisions/0094-bayun-dev.md) | Bayun Dev, a second app with early versions | Accepted |
 | [0095](decisions/0095-formats-of-pages.md) | The client says which image formats it can show | Accepted |
 | [0096](decisions/0096-thumbnails-of-large-jpeg.md) | Thumbnails of large JPEG pages | Accepted |
+| [0097](decisions/0097-downloads-in-the-app.md) | Downloads in the app | Proposed |
+| [0098](decisions/0098-progress-without-a-network.md) | The app's database and progress without a network | Proposed |
