@@ -25,5 +25,5 @@ The web app comes from the server (ADR-0084), so an update of the server also up
 
 ## Consequences
 
-- A proxy that removes the `ETag` turns the message off. Closing and opening the app still gets the new version, because the browser checks every file (ADR-0084).
+- A proxy that removes the `ETag` turns the message off. Closing and opening the app still gets the new version, because the server tells the browser to check every file each time.
 - A proxy that changes the `ETag` on every request would show the message all the time. We come back to this if it happens to someone.
