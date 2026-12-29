@@ -105,3 +105,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0087](decisions/0087-fonts-for-other-scripts.md) | Fonts for other scripts in a browser | Accepted |
 | [0088](decisions/0088-app-releases-and-updates.md) | Releases and updates of the app | Accepted |
 | [0089](decisions/0089-moving-through-long-lists.md) | Moving through long lists | Accepted |
+| [0090](decisions/0090-comic-reader.md) | The comic reader | Proposed |
