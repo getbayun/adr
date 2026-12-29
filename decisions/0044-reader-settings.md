@@ -1,6 +1,6 @@
 # ADR-0044: Reader settings
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-26, rewritten 2026-12-29
 
 ## Context
@@ -17,17 +17,23 @@ There are two kinds of settings. The direction belongs to the comic and is the s
 
 - The **mode**: pages from left to right, pages from right to left, or a vertical strip.
 - Whether the first page stands alone when there are two pages on the screen.
-- We take the first value that exists: from the series, from the library, from the metadata of the file, and at the end pages from left to right. A comic without a series has its own value in place of the one from the series.
-- A person changes them in the settings of the reader. A change applies to the current series. "Set for the whole library" changes the library for this profile, and "Use the settings of the library" removes the value of the series.
+- We take the first value that exists: from the series, from the library, from the metadata of the file, and at the end pages from left to right with the first page alone. A comic without a series has its own value in place of the one from the series.
+- There are three places to change them:
+  1. The settings of a library. Most people keep manga, comics and webtoons in separate libraries, so this is usually enough.
+  2. The page of a series, when it differs from its library.
+  3. The settings of the reader, while reading. This is the same value as on the page of the series, so the change stays for the whole series.
+- In the reader, "Set for the whole library" changes the library for this profile, and "Use the settings of the library" removes the value of the series.
 - The settings say where the current value comes from.
 
 **Settings of the screen, saved on the device for the profile**
+
+The first value is the default.
 
 - Two pages next to each other: automatic, never.
 - Animation of the page turn: on, off.
 - Background: dark, light, automatic.
 - Zooming out below the size of the screen: allowed, not allowed.
-- The side of the slider in a strip: left, right.
+- The side of the slider in a strip: right, left.
 
 **In the API**
 

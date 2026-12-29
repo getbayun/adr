@@ -1,6 +1,6 @@
 # ADR-0090: The comic reader
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-29
 
 ## Context
@@ -63,7 +63,7 @@ The app shows comics but can't open them yet. The reader has to work for manga, 
 
 ## Consequences
 
-- Pairs are wrong when a scan lacks a page or has an extra one. The setting for the first page moves them by one.
+- Pairs are wrong when a scan lacks a page or has an extra one. The setting for the first page moves them by one, up to the next wide page.
 - The automatic background needs a look at the pixels of every page. We measure it on a phone.
 - We can't describe the pictures to a screen reader (ADR-0063).
 - Pages in JPEG XL need the conversion from ADR-0075.

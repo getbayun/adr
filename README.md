@@ -59,7 +59,7 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0041](decisions/0041-reading-history.md) | Reading history | Accepted |
 | [0042](decisions/0042-detecting-file-changes.md) | Detecting file changes | Accepted |
 | [0043](decisions/0043-backups.md) | Backups | Accepted |
-| [0044](decisions/0044-reader-settings.md) | Reader settings | Proposed |
+| [0044](decisions/0044-reader-settings.md) | Reader settings | Accepted |
 | [0045](decisions/0045-online-metadata.md) | Online metadata | Proposed |
 | [0046](decisions/0046-review-queue.md) | Review queue for new files | Proposed |
 | [0047](decisions/0047-annotations.md) | Bookmarks, highlights and notes | Proposed |
@@ -105,4 +105,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0087](decisions/0087-fonts-for-other-scripts.md) | Fonts for other scripts in a browser | Accepted |
 | [0088](decisions/0088-app-releases-and-updates.md) | Releases and updates of the app | Accepted |
 | [0089](decisions/0089-moving-through-long-lists.md) | Moving through long lists | Accepted |
-| [0090](decisions/0090-comic-reader.md) | The comic reader | Proposed |
+| [0090](decisions/0090-comic-reader.md) | The comic reader | Accepted |
