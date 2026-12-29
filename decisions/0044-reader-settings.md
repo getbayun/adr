@@ -35,9 +35,14 @@ The first value is the default.
 - Zooming out below the size of the screen: allowed, not allowed.
 - The side of the slider in a strip: right, left.
 
+**Other formats**
+
+- The settings of the comic are really settings of fixed pages, so they also apply to PDF. They don't apply to EPUB, because a novel in a manga series doesn't read from right to left.
+- Text will have its own group of settings, such as the font and its size, on the same levels and with its own address.
+
 **In the API**
 
-- An answer about a rendition contains the settings that apply to it and where each comes from, so opening a comic needs no other request.
+- An answer about a rendition contains the settings that apply to it and where each comes from, so opening a comic needs no other request. A format without fixed pages has `null` there.
 - A series, a library and a comic without a series each have an address for the settings of the profile, to save and to remove them.
 
 ## Options considered

@@ -53,7 +53,15 @@ The app shows comics but can't open them yet. The reader has to work for manga, 
 - It sends a session at the end of reading (ADR-0077). A break longer than 5 minutes ends a session.
 - When the server can't be reached, the reader keeps the last place and tries again. Reading without a connection comes in the next step.
 
+**Other formats later**
+
+- The reader has two parts. The outer one is the same for every format: the menu, the taps and keys, the slider, the end of a volume, the progress and the sessions. The inner one shows the content.
+- Now there is one inner part, for fixed pages. It gets pages with a size and an image, and it doesn't know that they come from a CBZ, so a PDF can use it too.
+- Text that flows, such as EPUB, will get its own inner part. It has no fixed page numbers, so the outer part takes the text for the place from the inner one, such as "Page 3 of 190" or "Chapter 4, 38%".
+
 ## Options considered
+
+- **One reader for each format:** simpler at the start, but the menu, the gestures and the progress would be written three times and would drift apart.
 
 - **One page as wide as a wide screen, scrolled down:** larger text, but every page needs scrolling. The owner chose two pages.
 - **Two pages without looking at wide ones:** simpler, but drawings across two pages would be cut or would shift the pairs.
