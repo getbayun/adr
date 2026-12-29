@@ -108,3 +108,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0090](decisions/0090-comic-reader.md) | The comic reader | Accepted |
 | [0091](decisions/0091-new-version-of-the-web-app.md) | A new version of the web app | Proposed |
 | [0092](decisions/0092-full-screen-in-a-browser.md) | Full screen in a browser | Proposed |
+| [0093](decisions/0093-thumbnails-of-pages.md) | Thumbnails of pages | Proposed |
