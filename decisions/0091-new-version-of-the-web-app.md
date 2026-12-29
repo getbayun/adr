@@ -1,6 +1,6 @@
 # ADR-0091: A new version of the web app
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-29
 
 ## Context
