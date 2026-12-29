@@ -1,6 +1,6 @@
 # ADR-0094: Bayun Dev, a second app with early versions
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-29
 
 ## Context
