@@ -109,3 +109,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0091](decisions/0091-new-version-of-the-web-app.md) | A new version of the web app | Accepted |
 | [0092](decisions/0092-full-screen-in-a-browser.md) | Full screen in a browser | Accepted |
 | [0093](decisions/0093-thumbnails-of-pages.md) | Thumbnails of pages | Accepted |
+| [0094](decisions/0094-bayun-dev.md) | Bayun Dev, a second app with early versions | Accepted |
