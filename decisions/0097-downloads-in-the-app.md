@@ -61,6 +61,13 @@ These are single runs without a real server, so they show what the package itsel
 - **Download while reading** adds the next unread ones when a chapter is opened.
 - **Delete after reading** counts back from the one that was just finished. "The last one" deletes it when it is closed. The rule covers everything downloaded, also by hand. It never deletes what is open, what isn't read, or what has progress that the server doesn't know yet.
 
+**When a phone stops the app in the background**
+
+- Under "Download new chapters" the settings say when the app last looked for them. "Nothing comes by itself?" next to it opens a short help.
+- The help says what happens, and has two buttons. One opens the system page of our app, where the battery settings are and, on some phones, starting by itself. The other opens the page of <https://dontkillmyapp.com> for the maker of the device, or its general page.
+- When the app hasn't looked for new chapters for two days, although it was on, the settings show this help without being asked.
+- The app doesn't ask Android to free it from saving battery. The person decides about that in the system settings.
+
 **Space**
 
 - There is no limit to set. The place "Downloads" shows how much everything takes and how much is free.
@@ -88,6 +95,8 @@ These are single runs without a real server, so they show what the package itsel
 - **A package with ready pages, made by the server:** one request for a volume, but the server would keep converting pages while someone waits, and it is new code on both sides. It stays as a way out if single pages turn out to be slow.
 - **Downloads in the browser:** a folder on the disk works only in some browsers, the hidden storage of a page can disappear, and both need a service worker, which ADR-0091 rejected.
 - **A limit of space:** one more thing to set, and the settings for deleting do the same better.
+- **Our own instructions for every phone maker:** in the person's language, but they change with every version of a system, and we don't have the devices to check them.
+- **Asking to be free from saving battery with one tap:** the quickest for the person, but Google Play allows it only to a few kinds of apps, and fetching new chapters isn't one of them.
 - **A Live Update for all downloads:** Android asks to keep it for what a person started, and something that the app does by itself would cover the screen for no reason.
 - **Every series for new chapters:** a large library would fill the device in one night.
 
@@ -96,7 +105,8 @@ These are single runs without a real server, so they show what the package itsel
 - Reading works without a network, and the reader doesn't need a second way of working.
 - A volume means about 200 small requests. The server already limits how many pages it converts at once.
 - `background_downloader` can show a group notification, but not a Live Update. We need a small piece of our own code for Android.
-- Nobody promises when Android looks for new chapters. Some makers stop apps in the background more than Android does, and the settings have to say so.
+- Nobody promises when Android looks for new chapters. Some makers stop apps in the background more than Android does. The help shows a way, but can't change that for the person.
+- dontkillmyapp.com is only in English. On 2026-12-30 its page for Xiaomi described MIUI up to version 14 and didn't mention HyperOS, so names of settings can differ. The site learns only that someone opened it from their browser.
 - On iOS the Live Update would be a Live Activity. We come back to it when there is a device to test on.
 - To check on a phone and a tablet: a download with the app closed and after a restart of the device, a change from Wi-Fi to mobile data, a full disk, a swiped notification, and signing out during a download.
-- Sources: <https://developer.android.com/develop/ui/compose/notifications/live-update>, <https://developer.android.com/develop/background-work/background-tasks/uidt>, <https://pub.dev/packages/background_downloader>
+- Sources: <https://developer.android.com/develop/ui/compose/notifications/live-update>, <https://developer.android.com/develop/background-work/background-tasks/uidt>, <https://developer.android.com/training/monitoring-device-state/doze-standby>, <https://dontkillmyapp.com/xiaomi>, <https://pub.dev/packages/background_downloader>
