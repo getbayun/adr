@@ -1,6 +1,6 @@
 # ADR-0098: The app's database and progress without a network
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-29
 
 ## Context
