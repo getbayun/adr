@@ -1,6 +1,6 @@
 # ADR-0099: Thumbnails come after the pages of a download
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-30
 
 ## Context
