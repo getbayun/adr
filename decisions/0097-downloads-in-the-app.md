@@ -52,12 +52,12 @@ These are single runs without a real server, so they show what the package itsel
 |---|---|---|
 | Only over Wi-Fi | on, off | on |
 | Pages at the same time | 1, 2, 3, 5, 10 | 3 |
-| Download new chapters | on, off | off |
+| Download new chapters | off, 3, 5, 10, all | off |
 | Download while reading | off, or the next 2, 3, 5, 10 | off |
 | Delete after reading | off, the last one, the second to last, the third, fourth or fifth back | off |
 
 - "Chapter" here also means a volume, whatever the series is made of.
-- **Download new chapters** covers the series that someone in this profile is reading. The app looks for new ones when it opens and about every 6 hours in the background. The system can move that, so a new chapter doesn't come at once.
+- **Download new chapters** covers the series that someone in this profile is reading. The app looks for new ones when it opens and about every 6 hours in the background. The system can move that, so a new chapter doesn't come at once. The number is how many come from one series at one time, in the order of reading. New means that the server added it since the last look, also when it is an old volume.
 - **Download while reading** adds the next unread ones when a chapter is opened.
 - **Delete after reading** counts back from the one that was just finished. "The last one" deletes it when it is closed. The rule covers everything downloaded, also by hand. It never deletes what is open, what isn't read, or what has progress that the server doesn't know yet.
 
