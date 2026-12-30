@@ -1,6 +1,6 @@
 # ADR-0100: What starts an early version
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-30
 
 ## Context
