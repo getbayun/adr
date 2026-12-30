@@ -114,3 +114,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0096](decisions/0096-thumbnails-of-large-jpeg.md) | Thumbnails of large JPEG pages | Accepted |
 | [0097](decisions/0097-downloads-in-the-app.md) | Downloads in the app | Accepted |
 | [0098](decisions/0098-progress-without-a-network.md) | The app's database and progress without a network | Accepted |
+| [0099](decisions/0099-thumbnails-after-the-pages.md) | Thumbnails come after the pages of a download | Proposed |
