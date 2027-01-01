@@ -75,7 +75,9 @@ These are single runs without a real server, so they show what the package itsel
 
 **What a person sees**
 
-- "Downloads" shows the queue at the top: what is being downloaded, the page it has reached, and what waits. Each one can be paused, cancelled, moved to the front or tried again. Ready volumes are below, by series, with their size.
+- "Downloads" shows the queue at the top: what is being downloaded, the page it has reached, and what waits. Each one can be cancelled, moved to the front or tried again. Ready volumes are below, by series, with their size.
+- **Pause covers the whole queue**, of every profile on the device. The button in the app and the one in the notification do the same, and a single volume has no pause of its own. While the queue is paused nothing is downloaded: whatever comes to it waits too, also a new chapter, something added by hand or tried again. Only Resume starts it. The pause stays when the app or the device starts again.
+- When someone adds a volume to a paused queue, a short message says that downloads are paused and has a button Resume.
 - A cover and a row of a volume have a mark: waits, being downloaded, ready.
 - **Started by hand:** a Live Update with the title, a progress bar and a text such as "12/20" in the status bar. The buttons are Pause and Cancel. When someone swipes it away, it doesn't come back for that download.
 - **Started by the app:** a quiet notification with a progress bar, without a sound and without the text in the status bar.
@@ -98,6 +100,7 @@ These are single runs without a real server, so they show what the package itsel
 - **Our own instructions for every phone maker:** in the person's language, but they change with every version of a system, and we don't have the devices to check them.
 - **Asking to be free from saving battery with one tap:** the quickest for the person, but Google Play allows it only to a few kinds of apps, and fetching new chapters isn't one of them.
 - **A Live Update for all downloads:** Android asks to keep it for what a person started, and something that the app does by itself would cover the screen for no reason.
+- **A pause for each volume:** someone could stop one and let the rest go on. But then new chapters start although the person has just pressed Pause, and the queue needs two kinds of pause to explain that. To read something else first, one can move it to the front.
 - **Every series for new chapters:** a large library would fill the device in one night.
 
 ## Consequences
