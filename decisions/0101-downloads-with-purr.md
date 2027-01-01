@@ -19,6 +19,7 @@ We tried it on a tablet with Android 17 and HyperOS 4, with a small app and 200 
 | App closed | All pages came. The system ended the app, and the task started again by itself |
 | App closed, Wi-Fi off for 20 seconds | The task stopped, and went on about 1 second after the network was back |
 | App closed, screen off, about 1.3 MB/s | All pages came, with at most 2.8 seconds between two pages |
+| App closed, screen off for 9 minutes, about 0.35 MB/s | All pages came, and the system didn't freeze the app |
 | Notification swiped away 36 times | It stayed away 35 times. Once it came back, and its numbers went on |
 | Over Wi-Fi, 3 pages at the same time | 17.2 s, as fast as the network |
 
@@ -71,6 +72,6 @@ This changes ADR-0080 and ADR-0097 in the points below. The rest of them stays.
 - Two ways of downloading mean two sets of tests. When `purr` covers older Androids and background work, `background_downloader` can go.
 - Trying again, free space and unfinished files are now our code.
 - We keep one more package up to date. It is small, and a new Android can change its rules for such tasks.
-- To check before the release: the phone, running on battery, a slow network with the screen off, mobile data with "only over Wi-Fi" on, a restart of the device, and signing out during a download.
+- To check before the release: the phone, running on battery, mobile data with "only over Wi-Fi" on, a restart of the device, and signing out during a download.
 - On iOS a similar task exists from iOS 26. We come back to it when there is a device to test on.
 - Sources: <https://developer.android.com/develop/background-work/background-tasks/uidt>, <https://developer.android.com/develop/ui/views/notifications/live-update>, <https://github.com/781flyingdutchman/background_downloader/issues/703>
