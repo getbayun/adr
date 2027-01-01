@@ -116,3 +116,4 @@ Statuses: Open, Proposed, Accepted, Rejected, Superseded.
 | [0098](decisions/0098-progress-without-a-network.md) | The app's database and progress without a network | Accepted |
 | [0099](decisions/0099-thumbnails-after-the-pages.md) | Thumbnails come after the pages of a download | Accepted |
 | [0100](decisions/0100-start-of-early-versions.md) | What starts an early version | Accepted |
+| [0101](decisions/0101-downloads-with-purr.md) | Downloads that a person starts go through purr | Accepted |
