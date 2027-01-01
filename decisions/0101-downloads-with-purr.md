@@ -1,6 +1,6 @@
 # ADR-0101: Downloads that a person starts go through purr
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2027-01-01
 
 ## Context
