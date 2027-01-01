@@ -28,6 +28,13 @@ Downloads (ADR-0097) need a list that survives too.
 - When the server refuses one report for good, for example because the comic is gone, the app drops that one and sends the rest. When the token doesn't work any more, everything waits until the person signs in again to the same account.
 - Before signing out, the app sends what waits. When it can't, it says what would be lost and asks.
 
+**What the person sees**
+
+- When something waits for longer than a minute, the app says so. Shorter waits are normal while reading and show nothing.
+- A volume with progress that waits has a small cloud icon next to its page. The screen of its series and "Downloads" say in one sentence that the progress is saved on this device and goes to the server once it can be reached.
+- When only settings of the reader wait, the sentence is about the settings, and no volume has the icon.
+- The icon has a text for screen readers. Everything disappears by itself after sending, and nothing asks the person to act.
+
 **A clock that is wrong**
 
 - The server refuses a time that is more than 5 minutes ahead. The app compares its clock with the `Date` of the server's answers, and corrects the times that wait by that difference before sending.
